@@ -168,3 +168,15 @@ Apply two consecutive serial `1` inputs and verify that the FSM reaches state A 
 | `IT24103485` | Sellapperuma B.A. |
 | `IT24100888` | L P Jayasinghe |
 | `IT24610799` | Kalpage M.L.P. |
+
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software. You must include the copyright notice and this permission notice in all copies or substantial portions of the software. The software is provided **"as is"**, without warranty of any kind, express or implied.
+
+**Copyright (c) 2026 Bashitha Sellapperuma** — [it24103485@my.sliit.lk](mailto:it24103485@my.sliit.lk)
+
+See the [LICENSE](LICENSE) file for the full text of the license.
